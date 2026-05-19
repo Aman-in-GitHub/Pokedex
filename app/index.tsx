@@ -189,10 +189,18 @@ export default function Index() {
 
       const res: any = await verifyWithPokedex(tempPath || "");
 
+      const detectedPokemon = Array.isArray(res?.message)
+        ? res.message[0]
+        : null;
+
+      const dexNumber = Number(detectedPokemon?.dexNumber);
+
       if (
-        !res ||
-        res.message[0].dexNumber === "undefined" ||
-        res.message[0].name === "undefined"
+        !res?.success ||
+        !detectedPokemon ||
+        detectedPokemon.name === "unknown" ||
+        detectedPokemon.dexNumber === "unknown" ||
+        Number.isNaN(dexNumber)
       ) {
         playRunawaySound();
 
@@ -208,7 +216,7 @@ export default function Index() {
       const pokemon = await db
         .select()
         .from(schema.pokemons)
-        .where(eq(schema.pokemons.id, parseInt(res.message[0].dexNumber)));
+        .where(eq(schema.pokemons.id, dexNumber));
 
       router.navigate({
         pathname: "/caught",
