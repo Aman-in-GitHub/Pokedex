@@ -1,6 +1,6 @@
 # Pokédex
 
-<img src="./screenshots/Home.png" alt="Pokédex Screenshot"/>
+<img src="./screenshots/Home.png" alt="Pokédex Screenshot" width="350" />
 
 An interactive Pokémon recognition app built with React Native and Expo. Point your camera at anything and let the app identify which Pokémon it most resembles!
 
