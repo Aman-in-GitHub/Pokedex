@@ -1,6 +1,8 @@
 # Pokédex
 
-A local-first, smooth, interactive Pokémon recognition app built with React Native and Expo. Point your camera at anything and let the app identify which Pokémon it most resembles!
+<img src="./screenshots/Home.png" alt="Pokédex Screenshot"/>
+
+An interactive Pokémon recognition app built with React Native and Expo. Point your camera at anything and let the app identify which Pokémon it most resembles!
 
 Try it now: [Android apk](https://github.com/Aman-in-GitHub/Pokedex/releases/download/v0.4.0/Pokedex.apk) _it probably won't work_ :(
 
